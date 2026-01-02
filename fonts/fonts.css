@@ -1,0 +1,24 @@
+@font-face{
+    font-family: "oswald";
+    src: url("../fonts/Oswald-VariableFont_wght.ttf");
+}
+
+@font-face{
+    font-family: "maitree";
+    src: url("../fonts/Maitree-Regular.ttf");
+}
+
+@font-face{
+    font-family: "work sans";
+    src: url("../fonts/WorkSans-VariableFont_wght.ttf");
+}
+
+@font-face{
+    font-family: "condiment";
+    src: url("../fonts/Condiment-Regular.ttf");
+}
+
+@font-face{
+    font-family: "YesevaOne";
+    src: url("../fonts/YesevaOne-Regular.ttf");
+}
